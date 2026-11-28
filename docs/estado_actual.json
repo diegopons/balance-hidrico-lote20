@@ -1,50 +1,41 @@
 {
-  "generado_utc": "2026-11-27T18:39:49Z",
+  "generado_utc": "2026-11-28T17:19:18Z",
   "lote": {
     "nombre": "lote_6",
     "area_ha": 92.05
   },
   "campana": {
     "fecha_siembra": "2026-05-28",
-    "dias_desde_siembra": 181
+    "dias_desde_siembra": 182
   },
   "estado_actual": {
-    "fecha_del_dato": "2026-11-25",
+    "fecha_del_dato": "2026-11-26",
     "dias_de_atraso": 2,
-    "agua_util_mm": 314.6,
+    "agua_util_mm": 314.1,
     "agua_util_maxima_mm": 315.2,
-    "porcentaje_agua_util": 99.8,
+    "porcentaje_agua_util": 99.6,
     "condicion": "cómodo",
     "umbral_de_riego_pct": 50.0,
     "necesita_riego": false,
-    "falta_para_capacidad_de_campo_mm": 0.6,
+    "falta_para_capacidad_de_campo_mm": 1.2,
     "riego_sugerido_neto_mm": 0.0,
     "riego_sugerido_bruto_mm": 0.0,
     "eficiencia_de_aplicacion": 0.85,
     "riego_ajustado_por_pronostico": null,
     "ndvi": 0.067,
     "profundidad_raiz_cm": 200.0,
-    "consumo_del_dia_mm": 0.6
+    "consumo_del_dia_mm": 0.58
   },
   "acumulados_de_campana": {
     "lluvia_mm": 293.8,
     "lluvia_efectiva_mm": 278.5,
     "riego_aplicado_mm": 0.0,
-    "eto_mm": 543.0,
-    "consumo_del_cultivo_mm": 54.4,
+    "eto_mm": 548.7,
+    "consumo_del_cultivo_mm": 55.0,
     "percolacion_mm": 140.7,
-    "dias_calculados": 182
+    "dias_calculados": 183
   },
   "ultimos_dias": [
-    {
-      "fecha": "2026-11-12",
-      "lluvia_mm": 0.0,
-      "eto_mm": 6.86,
-      "consumo_mm": 0.69,
-      "agua_util_mm": 313.9,
-      "porcentaje_agua_util": 99.6,
-      "ndvi": 0.067
-    },
     {
       "fecha": "2026-11-13",
       "lluvia_mm": 22.8,
@@ -161,6 +152,15 @@
       "agua_util_mm": 314.6,
       "porcentaje_agua_util": 99.8,
       "ndvi": 0.067
+    },
+    {
+      "fecha": "2026-11-26",
+      "lluvia_mm": 0.0,
+      "eto_mm": 5.76,
+      "consumo_mm": 0.58,
+      "agua_util_mm": 314.1,
+      "porcentaje_agua_util": 99.6,
+      "ndvi": 0.067
     }
   ],
   "origen_de_los_datos": {
@@ -169,60 +169,60 @@
     }
   },
   "pronostico": {
-    "resumen": "Proyección a 9 días: no cruza el umbral; quedaría en 99 % el 06/12. Lluvia esperada: 8 mm.",
+    "resumen": "Proyección a 9 días: no cruza el umbral; quedaría en 100 % el 07/12. Lluvia esperada: 10 mm.",
     "dias": 9,
-    "lluvia_esperada_mm": 7.5,
+    "lluvia_esperada_mm": 10.5,
     "por_dia": [
       {
-        "fecha": "2026-11-28",
-        "lluvia_mm": 0.0,
-        "eto_mm": 6.78
-      },
-      {
         "fecha": "2026-11-29",
-        "lluvia_mm": 0.0,
-        "eto_mm": 6.84
+        "lluvia_mm": 0.1,
+        "eto_mm": 6.22
       },
       {
         "fecha": "2026-11-30",
-        "lluvia_mm": 0.8,
-        "eto_mm": 6.38
+        "lluvia_mm": 0.0,
+        "eto_mm": 6.48
       },
       {
         "fecha": "2026-12-01",
-        "lluvia_mm": 5.8,
-        "eto_mm": 6.03
+        "lluvia_mm": 7.7,
+        "eto_mm": 5.92
       },
       {
         "fecha": "2026-12-02",
-        "lluvia_mm": 0.3,
-        "eto_mm": 5.52
+        "lluvia_mm": 0.0,
+        "eto_mm": 6.39
       },
       {
         "fecha": "2026-12-03",
-        "lluvia_mm": 0.6,
-        "eto_mm": 3.66
+        "lluvia_mm": 0.2,
+        "eto_mm": 6.0
       },
       {
         "fecha": "2026-12-04",
-        "lluvia_mm": 0.0,
-        "eto_mm": 5.85
+        "lluvia_mm": 0.1,
+        "eto_mm": 6.31
       },
       {
         "fecha": "2026-12-05",
-        "lluvia_mm": 0.0,
-        "eto_mm": 6.85
+        "lluvia_mm": 1.6,
+        "eto_mm": 5.12
       },
       {
         "fecha": "2026-12-06",
+        "lluvia_mm": 0.8,
+        "eto_mm": 6.46
+      },
+      {
+        "fecha": "2026-12-07",
         "lluvia_mm": 0.0,
-        "eto_mm": 6.15
+        "eto_mm": 6.93
       }
     ],
     "proxima_lluvia": {
       "fecha": "2026-12-01",
-      "en_dias": 4,
-      "mm": 5.8
+      "en_dias": 3,
+      "mm": 7.7
     }
   },
   "calidad_ndvi": {
