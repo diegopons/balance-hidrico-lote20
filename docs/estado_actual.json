@@ -1,15 +1,15 @@
 {
-  "generado_utc": "2026-12-02T06:29:17Z",
+  "generado_utc": "2026-12-03T10:56:52Z",
   "lote": {
     "nombre": "lote_6",
     "area_ha": 92.05
   },
   "campana": {
     "fecha_siembra": "2026-05-28",
-    "dias_desde_siembra": 186
+    "dias_desde_siembra": 187
   },
   "estado_actual": {
-    "fecha_del_dato": "2026-11-30",
+    "fecha_del_dato": "2026-12-01",
     "dias_de_atraso": 2,
     "agua_util_mm": 315.2,
     "agua_util_maxima_mm": 315.2,
@@ -24,27 +24,18 @@
     "riego_ajustado_por_pronostico": null,
     "ndvi": 0.383,
     "profundidad_raiz_cm": 200.0,
-    "consumo_del_dia_mm": 2.67
+    "consumo_del_dia_mm": 2.68
   },
   "acumulados_de_campana": {
-    "lluvia_mm": 306.3,
-    "lluvia_efectiva_mm": 291.0,
+    "lluvia_mm": 319.5,
+    "lluvia_efectiva_mm": 304.2,
     "riego_aplicado_mm": 0.0,
-    "eto_mm": 573.0,
-    "consumo_del_cultivo_mm": 61.8,
-    "percolacion_mm": 145.2,
-    "dias_calculados": 187
+    "eto_mm": 578.6,
+    "consumo_del_cultivo_mm": 64.4,
+    "percolacion_mm": 155.8,
+    "dias_calculados": 188
   },
   "ultimos_dias": [
-    {
-      "fecha": "2026-11-17",
-      "lluvia_mm": 0.7,
-      "eto_mm": 6.25,
-      "consumo_mm": 0.62,
-      "agua_util_mm": 315.2,
-      "porcentaje_agua_util": 100.0,
-      "ndvi": 0.067
-    },
     {
       "fecha": "2026-11-18",
       "lluvia_mm": 0.6,
@@ -161,6 +152,15 @@
       "agua_util_mm": 315.2,
       "porcentaje_agua_util": 100.0,
       "ndvi": 0.383
+    },
+    {
+      "fecha": "2026-12-01",
+      "lluvia_mm": 13.2,
+      "eto_mm": 5.59,
+      "consumo_mm": 2.68,
+      "agua_util_mm": 315.2,
+      "porcentaje_agua_util": 100.0,
+      "ndvi": 0.383
     }
   ],
   "origen_de_los_datos": {
@@ -169,69 +169,70 @@
     }
   },
   "pronostico": {
-    "resumen": "Proyección a 9 días: no cruza el umbral; quedaría en 100 % el 11/12. Lluvia esperada: 45 mm.",
+    "resumen": "Proyección a 9 días: no cruza el umbral; quedaría en 97 % el 12/12. Lluvia esperada: 14 mm.",
     "dias": 9,
-    "lluvia_esperada_mm": 45.2,
+    "lluvia_esperada_mm": 14.1,
     "por_dia": [
-      {
-        "fecha": "2026-12-03",
-        "lluvia_mm": 0.0,
-        "eto_mm": 5.65
-      },
       {
         "fecha": "2026-12-04",
         "lluvia_mm": 0.0,
-        "eto_mm": 5.65
+        "eto_mm": 4.83
       },
       {
         "fecha": "2026-12-05",
         "lluvia_mm": 0.0,
-        "eto_mm": 6.77
+        "eto_mm": 6.68
       },
       {
         "fecha": "2026-12-06",
-        "lluvia_mm": 0.0,
-        "eto_mm": 6.87
+        "lluvia_mm": 1.5,
+        "eto_mm": 6.54
       },
       {
         "fecha": "2026-12-07",
-        "lluvia_mm": 0.6,
-        "eto_mm": 5.14
+        "lluvia_mm": 0.0,
+        "eto_mm": 6.35
       },
       {
         "fecha": "2026-12-08",
-        "lluvia_mm": 5.0,
-        "eto_mm": 5.2
+        "lluvia_mm": 2.2,
+        "eto_mm": 6.2
       },
       {
         "fecha": "2026-12-09",
-        "lluvia_mm": 6.6,
-        "eto_mm": 5.64
+        "lluvia_mm": 0.8,
+        "eto_mm": 6.27
       },
       {
         "fecha": "2026-12-10",
-        "lluvia_mm": 31.2,
-        "eto_mm": 2.97
+        "lluvia_mm": 0.0,
+        "eto_mm": 5.11
       },
       {
         "fecha": "2026-12-11",
-        "lluvia_mm": 1.8,
-        "eto_mm": 4.73
+        "lluvia_mm": 2.0,
+        "eto_mm": 6.06
+      },
+      {
+        "fecha": "2026-12-12",
+        "lluvia_mm": 7.6,
+        "eto_mm": 3.65
       }
     ],
     "proxima_lluvia": {
-      "fecha": "2026-12-08",
-      "en_dias": 6,
-      "mm": 5.0
+      "fecha": "2026-12-12",
+      "en_dias": 9,
+      "mm": 7.6
     }
   },
   "calidad_ndvi": {
-    "fechas_con_dato": 1,
+    "fechas_con_dato": 0,
     "descartadas_por_cobertura": 0,
     "descartadas_fuera_de_rango": 0,
     "ndvi_previo_descartado": null
   },
   "advertencias": [
+    "INCONSISTENTE: en este tramo no quedó ninguna fecha con NDVI válido. La curva se sostiene sobre supuestos, no sobre observaciones: no responder sobre el estado del cultivo.",
     "Es una estimación de apoyo: no reemplaza la recorrida del lote ni una calicata."
   ]
 }
