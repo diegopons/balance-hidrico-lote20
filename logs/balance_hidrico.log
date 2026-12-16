@@ -6868,3 +6868,8 @@
 2026-12-16 04:03:07,082 [INFO] src.publicar_estado: Estado publicado en docs/estado_actual.json (2026-12-14, 99 % de agua útil).
 2026-12-16 04:03:07,644 [INFO] src.notificaciones: Notificación de Telegram enviada.
 2026-12-16 04:03:07,645 [INFO] main: Corrida finalizada OK.
+2026-12-16 19:15:12,163 [INFO] main: ========== Nueva corrida de Balance Hídrico ==========
+2026-12-16 19:15:12,164 [INFO] src.aoi: AOI cargado desde GeoJSON: lote.geojson
+2026-12-16 19:15:12,182 [INFO] main: Lote cargado: 92.05 ha. BBox=(-63.872645, -31.729632, -63.861101, -31.719995)
+2026-12-16 19:15:12,182 [INFO] src.estado: Estado previo cargado: {'ultima_fecha_procesada': '2026-12-14', 'au_real_mm': 313.4544451778138, 'prof_raiz_cm': 200.0, 'ultimo_ndvi_valido': 0.38277512788772583}
+2026-12-16 19:15:12,184 [INFO] main: Nada nuevo para procesar todavía (último día procesado: 2026-12-14; próximo disponible recién el 2026-12-15 por el rezago de datos).
