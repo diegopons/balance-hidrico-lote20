@@ -7113,3 +7113,27 @@
 2026-12-26 15:29:22,439 [INFO] src.publicar_estado: Estado publicado en docs/estado_actual.json (2026-12-24, 100 % de agua útil).
 2026-12-26 15:29:23,088 [INFO] src.notificaciones: Notificación de Telegram enviada.
 2026-12-26 15:29:23,089 [INFO] main: Corrida finalizada OK.
+2026-12-27 15:50:13,671 [INFO] main: ========== Nueva corrida de Balance Hídrico ==========
+2026-12-27 15:50:13,672 [INFO] src.aoi: AOI cargado desde GeoJSON: lote.geojson
+2026-12-27 15:50:13,688 [INFO] main: Lote cargado: 92.05 ha. BBox=(-63.872645, -31.729632, -63.861101, -31.719995)
+2026-12-27 15:50:13,689 [INFO] src.estado: Estado previo cargado: {'ultima_fecha_procesada': '2026-12-24', 'au_real_mm': 315.25, 'prof_raiz_cm': 200.0, 'ultimo_ndvi_valido': 0.38277512788772583}
+2026-12-27 15:50:13,690 [INFO] main: Procesando rango nuevo: 2026-12-25 -> 2026-12-25
+2026-12-27 15:50:13,690 [INFO] main: Descargando NDVI (Sentinel-2 / CDSE Statistical API)...
+2026-12-27 15:50:14,446 [INFO] src.auth_cdse: Token CDSE obtenido, válido por 1800 s.
+2026-12-27 15:50:15,290 [INFO] src.ndvi_sentinelhub: NDVI: 0 fecha(s) con dato de 0 pasada(s). Descartadas: 0 por cobertura, 0 sin píxeles, 0 fuera de rango.
+2026-12-27 15:50:15,291 [INFO] main: NDVI: 0 fechas con imagen utilizable en el rango.
+2026-12-27 15:50:15,292 [INFO] main: Clima: fuentes en orden ['siga', 'openmeteo']
+2026-12-27 15:50:16,637 [WARNING] src.clima: Fuente 'siga' no disponible: No se pudo consultar el SIGA (https://siga.inta.gob.ar/CdnaUV0iiERRpFQE.php?param_type=estacion&param_value=): HTTP Error 404: Not Found
+2026-12-27 15:50:17,412 [INFO] src.clima_openmeteo: Open-Meteo: 1 días (archivo=1). Último dato: 2026-12-25.
+2026-12-27 15:50:17,416 [INFO] src.clima: Clima · openmeteo aportó 1 días de lluvia y 1 de ETo.
+2026-12-27 15:50:17,416 [INFO] main: Clima · origen de los datos — lluvia: openmeteo 1d | ETo: openmeteo 1d
+2026-12-27 15:50:17,416 [WARNING] main: Clima · 'siga' no se pudo usar: No se pudo consultar el SIGA (https://siga.inta.gob.ar/CdnaUV0iiERRpFQE.php?param_type=estacion&param_value=): HTTP Error 404: Not Found
+2026-12-27 15:50:17,419 [INFO] main: NDVI: 0 observaciones reales, 0 días interpolados, 1 sostenidos al final; hueco mayor entre imágenes: 0 días.
+2026-12-27 15:50:17,425 [INFO] src.estado: CSV actualizado: data/balance_hidrico_lote20.csv (212 filas totales)
+2026-12-27 15:50:17,427 [INFO] main: Última fecha procesada: 2026-12-25 | %AU=100.0 | AU real=315.2 mm | NDVI=0.383
+2026-12-27 15:50:17,462 [INFO] src.clima_openmeteo: Pronóstico: 9 días, hasta 2027-01-05. Lluvia esperada: 37.7 mm.
+2026-12-27 15:50:17,466 [INFO] main: Pronóstico: Proyección a 9 días: no cruza el umbral; quedaría en 100 % el 05/01. Lluvia esperada: 38 mm.
+2026-12-27 15:50:17,467 [INFO] main: Riego: reposición total 0.0 mm netos | ajustada 0.0 mm netos (descuenta 0.0 mm hasta 2026-12-30).
+2026-12-27 15:50:17,469 [INFO] src.publicar_estado: Estado publicado en docs/estado_actual.json (2026-12-25, 100 % de agua útil).
+2026-12-27 15:50:18,237 [INFO] src.notificaciones: Notificación de Telegram enviada.
+2026-12-27 15:50:18,238 [INFO] main: Corrida finalizada OK.

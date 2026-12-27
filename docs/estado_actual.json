@@ -1,15 +1,15 @@
 {
-  "generado_utc": "2026-12-26T15:29:22Z",
+  "generado_utc": "2026-12-27T15:50:17Z",
   "lote": {
     "nombre": "lote_6",
     "area_ha": 92.05
   },
   "campana": {
     "fecha_siembra": "2026-05-28",
-    "dias_desde_siembra": 210
+    "dias_desde_siembra": 211
   },
   "estado_actual": {
-    "fecha_del_dato": "2026-12-24",
+    "fecha_del_dato": "2026-12-25",
     "dias_de_atraso": 2,
     "agua_util_mm": 315.2,
     "agua_util_maxima_mm": 315.2,
@@ -24,27 +24,18 @@
     "riego_ajustado_por_pronostico": null,
     "ndvi": 0.383,
     "profundidad_raiz_cm": 200.0,
-    "consumo_del_dia_mm": 2.33
+    "consumo_del_dia_mm": 2.53
   },
   "acumulados_de_campana": {
-    "lluvia_mm": 436.1,
-    "lluvia_efectiva_mm": 412.9,
+    "lluvia_mm": 439.7,
+    "lluvia_efectiva_mm": 416.5,
     "riego_aplicado_mm": 0.0,
-    "eto_mm": 702.1,
-    "consumo_del_cultivo_mm": 123.7,
-    "percolacion_mm": 205.3,
-    "dias_calculados": 211
+    "eto_mm": 707.4,
+    "consumo_del_cultivo_mm": 126.2,
+    "percolacion_mm": 206.3,
+    "dias_calculados": 212
   },
   "ultimos_dias": [
-    {
-      "fecha": "2026-12-11",
-      "lluvia_mm": 1.7,
-      "eto_mm": 5.78,
-      "consumo_mm": 2.77,
-      "agua_util_mm": 311.5,
-      "porcentaje_agua_util": 98.8,
-      "ndvi": 0.383
-    },
     {
       "fecha": "2026-12-12",
       "lluvia_mm": 3.7,
@@ -161,6 +152,15 @@
       "agua_util_mm": 315.2,
       "porcentaje_agua_util": 100.0,
       "ndvi": 0.383
+    },
+    {
+      "fecha": "2026-12-25",
+      "lluvia_mm": 3.6,
+      "eto_mm": 5.27,
+      "consumo_mm": 2.53,
+      "agua_util_mm": 315.2,
+      "porcentaje_agua_util": 100.0,
+      "ndvi": 0.383
     }
   ],
   "origen_de_los_datos": {
@@ -169,60 +169,60 @@
     }
   },
   "pronostico": {
-    "resumen": "Proyección a 9 días: no cruza el umbral; quedaría en 94 % el 04/01. Lluvia esperada: 7 mm.",
+    "resumen": "Proyección a 9 días: no cruza el umbral; quedaría en 100 % el 05/01. Lluvia esperada: 38 mm.",
     "dias": 9,
-    "lluvia_esperada_mm": 7.3,
+    "lluvia_esperada_mm": 37.7,
     "por_dia": [
-      {
-        "fecha": "2026-12-27",
-        "lluvia_mm": 0.0,
-        "eto_mm": 6.15
-      },
       {
         "fecha": "2026-12-28",
         "lluvia_mm": 0.0,
-        "eto_mm": 6.67
+        "eto_mm": 6.43
       },
       {
         "fecha": "2026-12-29",
         "lluvia_mm": 0.0,
-        "eto_mm": 6.56
+        "eto_mm": 6.45
       },
       {
         "fecha": "2026-12-30",
-        "lluvia_mm": 6.9,
-        "eto_mm": 7.01
+        "lluvia_mm": 0.5,
+        "eto_mm": 6.54
       },
       {
         "fecha": "2026-12-31",
         "lluvia_mm": 0.0,
-        "eto_mm": 6.16
+        "eto_mm": 6.03
       },
       {
         "fecha": "2027-01-01",
         "lluvia_mm": 0.0,
-        "eto_mm": 6.13
+        "eto_mm": 5.96
       },
       {
         "fecha": "2027-01-02",
         "lluvia_mm": 0.0,
-        "eto_mm": 5.57
+        "eto_mm": 6.02
       },
       {
         "fecha": "2027-01-03",
-        "lluvia_mm": 0.0,
-        "eto_mm": 5.18
+        "lluvia_mm": 15.8,
+        "eto_mm": 3.06
       },
       {
         "fecha": "2027-01-04",
-        "lluvia_mm": 0.4,
-        "eto_mm": 5.92
+        "lluvia_mm": 15.8,
+        "eto_mm": 3.34
+      },
+      {
+        "fecha": "2027-01-05",
+        "lluvia_mm": 5.6,
+        "eto_mm": 4.06
       }
     ],
     "proxima_lluvia": {
-      "fecha": "2026-12-30",
-      "en_dias": 4,
-      "mm": 6.9
+      "fecha": "2027-01-03",
+      "en_dias": 7,
+      "mm": 15.8
     }
   },
   "calidad_ndvi": {
